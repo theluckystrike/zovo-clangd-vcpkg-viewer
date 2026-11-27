@@ -1,0 +1,12 @@
+[
+  {
+    "directory": "/workspace/build/release",
+    "command": "clang++ -std=c++20 -O2 -Wall -Wextra -fstack-protector-strong -D_FORTIFY_SOURCE=2 -I/workspace/include -I/workspace/third_party/fmt/include -c /workspace/src/engine.cpp -o engine.o",
+    "file": "/workspace/src/engine.cpp"
+  },
+  {
+    "directory": "/Users/dev/legacy-build",
+    "command": "clang++ -std=c++17 -O3 -w -I/Users/dev/sdk/include -DAPI_TOKEN=live_secret_987654 -c /workspace/src/legacy_net.cpp -o legacy_net.o",
+    "file": "/workspace/src/legacy_net.cpp"
+  }
+]

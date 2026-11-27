@@ -1,0 +1,287 @@
+{
+  "name": "zovo-clangd-vcpkg-viewer",
+  "displayName": "Clangd & vcpkg Config Viewer",
+  "description": "Inspect .clangd, .clang-format, .clang-tidy, compile_commands.json, vcpkg.json and conanfile.txt offline in VS Code: flags, rules and supply-chain audit.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-clangd-vcpkg-viewer"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-clangd-vcpkg-viewer/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-clangd-vcpkg-viewer#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "clangd",
+    "clang-tidy",
+    "clang-format",
+    "compile_commands",
+    "vcpkg",
+    "conan",
+    "cpp",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-clangvcpkg.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-clangvcpkg.viewer",
+        "displayName": "Clangd & vcpkg Config Viewer",
+        "selector": [
+          { "filenamePattern": ".clangd" },
+          { "filenamePattern": ".clang-format" },
+          { "filenamePattern": ".clang-tidy" },
+          { "filenamePattern": "compile_commands.json" },
+          { "filenamePattern": "vcpkg.json" },
+          { "filenamePattern": "conanfile.txt" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoClangvcpkg.openWith",
+        "title": "Open in Clangd & vcpkg Config Viewer",
+        "category": "Clangd & vcpkg Config Viewer",
+        "icon": "$(search)"
+      },
+      {
+        "command": "zovoClangvcpkg.openSample",
+        "title": "Open the Sample compile_commands.json",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.openWalkthrough",
+        "title": "Get Started",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.auditClangVcpkgConfig",
+        "title": "Audit Clangd & vcpkg security (Pro, 1 free try)",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.diffClangVcpkgConfig",
+        "title": "Compare two C++ config files (Pro, 1 free try)",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.exportClangVcpkgInventory",
+        "title": "Export C++ config inventory (Pro, 1 free try)",
+        "category": "Clangd & vcpkg Config Viewer"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoPro.auditClangVcpkgConfig",
+        "title": "Zovo Pro: Audit Clangd & vcpkg security"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoPro.diffClangVcpkgConfig",
+        "title": "Zovo Pro: Compare two C++ config files"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoPro.exportClangVcpkgInventory",
+        "title": "Zovo Pro: Export C++ config inventory"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoTitle.auditClangVcpkgConfig",
+        "title": "Zovo Pro: Audit Clangd & vcpkg security"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoTitle.diffClangVcpkgConfig",
+        "title": "Zovo Pro: Compare two C++ config files"
+      },
+      {
+        "command": "zovoClangvcpkg.zovoTitle.exportClangVcpkgInventory",
+        "title": "Zovo Pro: Export C++ config inventory"
+      },
+      {
+        "command": "zovoClangvcpkg.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoClangvcpkg.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoClangvcpkg.zovoTitle.auditClangVcpkgConfig",
+          "when": "activeCustomEditorId == 'zovo-clangvcpkg.viewer' && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoClangvcpkg.zovoTitle.diffClangVcpkgConfig",
+          "when": "activeCustomEditorId == 'zovo-clangvcpkg.viewer' && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoClangvcpkg.zovoTitle.exportClangVcpkgInventory",
+          "when": "activeCustomEditorId == 'zovo-clangvcpkg.viewer' && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoClangvcpkg.openWith",
+          "when": "resourceFilename =~ /(^\\.clangd$|^\\.clang-format$|^\\.clang-tidy$|^compile_commands\\.json$|^vcpkg\\.json$|^conanfile\\.txt$)/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoClangvcpkg.zovoPro.auditClangVcpkgConfig",
+          "when": "resourceFilename =~ /(^\\.clangd$|^\\.clang-format$|^\\.clang-tidy$|^compile_commands\\.json$|^vcpkg\\.json$|^conanfile\\.txt$)/i && !explorerResourceIsFolder && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoClangvcpkg.zovoPro.diffClangVcpkgConfig",
+          "when": "resourceFilename =~ /(^\\.clangd$|^\\.clang-format$|^\\.clang-tidy$|^compile_commands\\.json$|^vcpkg\\.json$|^conanfile\\.txt$)/i && !explorerResourceIsFolder && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoClangvcpkg.zovoPro.exportClangVcpkgInventory",
+          "when": "resourceFilename =~ /(^\\.clangd$|^\\.clang-format$|^\\.clang-tidy$|^compile_commands\\.json$|^vcpkg\\.json$|^conanfile\\.txt$)/i && !explorerResourceIsFolder && config.zovoClangvcpkg.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoClangvcpkg.auditClangVcpkgConfig", "when": "config.zovoClangvcpkg.showProTools" },
+        { "command": "zovoClangvcpkg.diffClangVcpkgConfig", "when": "config.zovoClangvcpkg.showProTools" },
+        { "command": "zovoClangvcpkg.exportClangVcpkgInventory", "when": "config.zovoClangvcpkg.showProTools" },
+        { "command": "zovoClangvcpkg.zovoPro.auditClangVcpkgConfig", "when": "false" },
+        { "command": "zovoClangvcpkg.zovoPro.diffClangVcpkgConfig", "when": "false" },
+        { "command": "zovoClangvcpkg.zovoPro.exportClangVcpkgInventory", "when": "false" },
+        { "command": "zovoClangvcpkg.zovoTitle.auditClangVcpkgConfig", "when": "false" },
+        { "command": "zovoClangvcpkg.zovoTitle.diffClangVcpkgConfig", "when": "false" },
+        { "command": "zovoClangvcpkg.zovoTitle.exportClangVcpkgInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "Clangd & vcpkg Config Viewer",
+      "properties": {
+        "zovoClangvcpkg.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Clangd, clang-tidy, compile_commands.json, vcpkg.json and conanfile.txt files up to this size open in Clangd & vcpkg Config Viewer."
+        },
+        "zovoClangvcpkg.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed C++ build entries, rules, dependencies and findings shown on one page."
+        },
+        "zovoClangvcpkg.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (security audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoClangvcpkg.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 C++ config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoClangvcpkg.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.clangvcpkg.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoClangvcpkg.start",
+        "title": "Get started with Clangd & vcpkg Config Viewer",
+        "description": "Inspect .clangd, .clang-format, .clang-tidy, compile_commands.json, vcpkg.json and conanfile.txt offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Clangd, compile_commands or vcpkg file",
+            "description": "Click any .clangd, .clang-tidy, compile_commands.json, vcpkg.json or conanfile.txt in the Explorer, or run Open in Clangd & vcpkg Config Viewer.\n[Open the sample compile_commands.json](command:zovoClangvcpkg.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A compile_commands.json file open in the viewer showing parsed translation units, include paths, compiler flags and hardening findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoClangvcpkg.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
